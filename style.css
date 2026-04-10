@@ -1,0 +1,277 @@
+* {
+    padding: 0;
+    margin: 0;
+}
+
+body {
+    font-family: 'Josefin Sans', sans-serif;
+    background-image: url(./image/bg-img.jpg);
+    background-size: cover;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.signin-container {
+    backdrop-filter: blur(10px);
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.5);
+    width: 100%;
+    max-width: 350px;
+}
+
+.signin-box {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.signin-box header {
+    text-align: center;
+    color: #001c28;
+}
+
+
+.signin-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.form-input {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.form-input label {
+    font-size: 16px;
+    color: #001c28;
+}
+
+.form-input input {
+    padding: 10px;
+    background: rgba(255, 255, 255, 0.5);
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+.form-input input:focus {
+    box-shadow: lightgray 0px 0px 5px;
+    outline: none;
+}
+
+.form-options {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: small;
+}
+
+.remember-me {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    color: #001c28;
+}
+
+.remember-me input {
+    width: 16px;
+    height: 16px;
+}
+
+.remember-me input:checked {
+    accent-color: #001c28;
+}
+
+.remember-me input:hover {
+    cursor: pointer;
+}
+
+.remember-me input:focus {
+    box-shadow: lightgray 0px 0px 5px;
+    outline: none;
+}
+
+.forgot-password {
+    color: #001c28;
+    text-decoration: none;
+}
+
+.forgot-password:hover {
+    text-decoration: underline;
+}
+
+.signin-button {
+    padding: 10px;
+    background-color: #001c28;
+    color: rgba(255, 255, 255, 0.764);
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.signin-button:hover {
+    box-shadow: lightgray 0px 0px 5px;
+    transition: 1s;
+}
+
+.login_footer {
+    text-align: center;
+    margin-top: 30px;
+    padding-top: 20px;
+    border-top: 1px solid #eee;
+    font-size: 14px;
+    color: rgba(255, 255, 255, 0.764);
+}
+
+.signup_link {
+    color: #667eea;
+    text-decoration: none;
+    font-weight: 600;
+    transition: color 0.3s ease;
+}
+
+.name-error,
+.email-error,
+.password-error {
+    color: red;
+    font-size: small;
+    display: none;
+}
+
+/* tablets */
+@media (max-width: 1024px) {
+    .signin-container {
+        padding: 25px;
+        width: 100%;
+        max-width: 300px;
+    }
+
+    .signin-box {
+        gap: 8px;
+    }
+
+    .signin-box header {
+        font-size: medium;
+    }
+
+    .signin-form {
+        gap: 8px;
+    }
+
+    .form-input {
+        gap: 8px;
+    }
+
+    .form-input label {
+        font-size: 14px;
+    }
+
+    .form-input input {
+        padding: 10px;
+        font-size: 14px;
+    }
+
+    .form-options {
+        font-size: small;
+        margin-top: 8px;
+    }
+
+    .remember-me {
+        gap: 4px;
+    }
+
+    .remember-me input {
+        width: 14px;
+        height: 14px;
+    }
+
+    .signin-button {
+        margin-top: 8px;
+        padding: 10px;
+        font-size: 14px;
+    }
+
+    .login_footer {
+        margin-top: 20px;
+        padding-top: 12px;
+        font-size: 12px;
+    }
+
+    .signup_link {
+        font-size: 12px;
+    }
+}
+
+/* mobile */
+@media (max-width: 640px) {
+    .signin-container {
+        padding: 20px;
+        width: 100%;
+        max-width: 200px;
+    }
+
+    .signin-box {
+        gap: 10px;
+    }
+
+    .signin-box header {
+        font-size: x-small;
+    }
+
+    .signin-box p {
+        font-size: x-small;
+    }
+
+    .signin-form {
+        gap: 5px;
+    }
+
+    .form-input {
+        gap: 5px;
+    }
+
+    .form-input label {
+        font-size: 12px;
+    }
+
+    .form-input input {
+        padding: 8px;
+        font-size: 10px;
+    }
+
+    .form-options {
+        font-size: x-small;
+        margin-top: 5px;
+    }
+
+    .remember-me {
+        gap: 2px;
+    }
+
+    .remember-me input {
+        width: 12px;
+        height: 12px;
+    }
+
+    .signin-button {
+        margin-top: 5px;
+        padding: 8px;
+        font-size: 12px;
+    }
+
+    .login_footer {
+        margin-top: 15px;
+        padding-top: 10px;
+        font-size: 10px;
+    }
+
+    .signup_link {
+        font-size: 10px;
+    }
+}

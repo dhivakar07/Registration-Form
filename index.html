@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <title>Registration Form</title>
+  </head>
+  <body>
+    <!-- Sign In Container -->
+    <section class="signin-container">
+      <section class="signin-box">
+        <!-- Header -->
+        <header>
+          <h1>Start Here</h1>
+          <p>Welcome to our registration page!</p>
+        </header>
+        <!-- Form -->
+        <form class="signin-form">
+          <div class="form-input">
+            <label for="name">Name</label>
+            <input
+              type="text"
+              id="name"
+              placeholder="Enter your name"
+              required
+            />
+            <span class="name-error">Name field is empty</span>
+          </div>
+          <div class="form-input">
+            <label for="email">Email</label>
+            <input
+              type="email"
+              id="email"
+              placeholder="Enter your email"
+              required
+            />
+            <span class="email-error">Please enter a valid email address</span>
+          </div>
+          <div class="form-input">
+            <label for="password">Password</label>
+            <input
+              type="password"
+              id="password"
+              placeholder="Enter your password"
+              required
+            />
+            <span class="password-error"
+              >Password must contain at least 6 digits long</span
+            >
+          </div>
+
+          <div class="form-options">
+            <label class="remember-me">
+              <input type="checkbox" name="remember" id="remember" />
+              <span>Remember me</span>
+            </label>
+            <a href="#" class="forgot-password">Forgot Password?</a>
+          </div>
+          <button type="submit" class="signin-button">Sign In</button>
+        </form>
+      </section>
+
+      <footer class="login_footer">
+        <p>
+          Don't have an account?
+          <a href="#" class="signup_link">Sign up here</a>
+        </p>
+      </footer>
+    </section>
+    <script src="script.js"></script>
+  </body>
+</html>
