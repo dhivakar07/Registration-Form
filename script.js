@@ -46,5 +46,8 @@ signinButton.addEventListener("click", function (event) {
   //   After all validation
   if (valid == true) {
     alert("Account created successfully..!");
+    name.value = "";
+    email.value = "";
+    password.value = "";
   }
 });
